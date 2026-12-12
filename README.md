@@ -1,11 +1,20 @@
 # StatAgent
 
+[![StatAgent Method selection. Which statistical method fits the data and the question?](docs/visuals/cover.svg)](https://github.com/NavidBroumandfar/statagent/wiki)
+
 Experimental Python toolkit for statistical analysis, with a prototype
 agent-assisted workflow for choosing and explaining methods.
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="docs/visuals/workflow.svg" alt="The default demo uses rules to select a statistical method. The report separates successful and failed analyses.">
+</picture>
+
+[Data examiner](statagent/agent/data_examiner.py) · [Method selection](statagent/agent/statistical_agent.py) · [Execution](statagent/agent/orchestrator.py)
 
 ## Project Status
 
